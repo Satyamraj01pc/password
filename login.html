@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>TSV Login</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Orbitron',sans-serif;
+}
+
+body{
+
+height:100vh;
+
+display:flex;
+justify-content:center;
+align-items:center;
+
+background:
+linear-gradient(rgba(0,0,0,.85),rgba(0,0,0,.92)),
+url("https://images.unsplash.com/photo-1542751371-adc38448a05e");
+
+background-size:cover;
+background-position:center;
+
+overflow:hidden;
+
+}
+
+.login-box{
+
+width:420px;
+
+padding:45px;
+
+background:rgba(15,15,15,.95);
+
+border:2px solid orange;
+
+border-radius:20px;
+
+box-shadow:
+0 0 20px orange,
+0 0 50px rgba(255,140,0,.35);
+
+text-align:center;
+
+}
+
+.logo{
+
+width:95px;
+height:95px;
+
+object-fit:contain;
+
+margin-bottom:20px;
+
+}
+
+h1{
+
+color:#FFD700;
+
+margin-bottom:10px;
+
+font-size:32px;
+
+}
+
+p{
+
+color:#ccc;
+
+margin-bottom:35px;
+
+line-height:26px;
+
+}
+
+#googleLogin{
+
+width:100%;
+
+padding:16px;
+
+font-size:18px;
+
+font-weight:bold;
+
+border:none;
+
+border-radius:12px;
+
+cursor:pointer;
+
+background:linear-gradient(45deg,#ff6600,#FFD700);
+
+color:#000;
+
+transition:.3s;
+
+}
+
+#googleLogin:hover{
+
+transform:scale(1.04);
+
+box-shadow:0 0 20px orange;
+
+}
+
+#loading{
+
+display:none;
+
+margin-top:25px;
+
+color:#FFD700;
+
+font-size:15px;
+
+}
+
+.back{
+
+display:inline-block;
+
+margin-top:30px;
+
+color:#fff;
+
+text-decoration:none;
+
+}
+
+.back:hover{
+
+color:#FFD700;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="login-box">
+
+<img src="Clan logo.png" class="logo">
+
+<h1>TSV ESPORTS</h1>
+
+<p>
+
+Login with your Google Account to access
+the official TSV Players Database.
+
+</p>
+
+<button id="googleLogin">
+
+Sign in with Google
+
+</button>
+
+<div id="loading">
+
+Please wait...
+
+</div>
+
+<a href="index.html" class="back">
+
+⬅ Back To Home
+
+</a>
+
+</div>
+
+<!-- Firebase Config -->
+<script type="module" src="firebase.js"></script>
+
+</body>
+</html>

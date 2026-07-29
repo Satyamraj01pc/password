@@ -1,0 +1,168 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Orbitron',sans-serif;
+}
+
+body{
+background:linear-gradient(135deg,#050505,#151515,#2b1200);
+color:white;
+min-height:100vh;
+}
+
+header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 6%;
+background:#111;
+border-bottom:2px solid orange;
+position:sticky;
+top:0;
+z-index:1000;
+}
+
+.logo{
+display:flex;
+align-items:center;
+gap:15px;
+}
+
+.logo img{
+width:65px;
+height:65px;
+object-fit:contain;
+}
+
+.logo h2{
+color:#FFD700;
+}
+
+.user{
+display:flex;
+align-items:center;
+gap:15px;
+}
+
+#userPhoto{
+width:55px;
+height:55px;
+border-radius:50%;
+border:2px solid orange;
+display:none;
+}
+
+#userName{
+color:#FFD700;
+font-size:18px;
+}
+
+#userEmail{
+font-size:13px;
+color:#bbb;
+}
+
+#logoutBtn{
+padding:10px 20px;
+border:none;
+border-radius:8px;
+cursor:pointer;
+background:#ff6600;
+color:white;
+font-weight:bold;
+}
+
+#logoutBtn:hover{
+background:#ff8800;
+}
+
+.top{
+text-align:center;
+padding:40px 20px;
+}
+
+.top h1{
+font-size:42px;
+color:#FFD700;
+margin-bottom:20px;
+}
+
+#searchBox{
+width:90%;
+max-width:450px;
+padding:14px;
+border:2px solid orange;
+border-radius:10px;
+background:#111;
+color:white;
+font-size:16px;
+outline:none;
+}
+
+#playersContainer{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:25px;
+padding:40px;
+}
+
+.player-card{
+background:#111;
+border:2px solid orange;
+border-radius:18px;
+padding:20px;
+text-align:center;
+transition:.3s;
+}
+
+.player-card:hover{
+transform:translateY(-8px);
+box-shadow:0 0 20px orange;
+}
+
+.player-card img{
+width:120px;
+height:120px;
+border-radius:50%;
+border:4px solid gold;
+object-fit:cover;
+margin-bottom:15px;
+}
+
+.player-card h2{
+color:#FFD700;
+margin-bottom:10px;
+}
+
+.player-card p{
+margin:6px 0;
+color:#ddd;
+}
+
+.badge{
+display:inline-block;
+margin-top:10px;
+padding:6px 14px;
+border-radius:20px;
+background:gold;
+color:black;
+font-weight:bold;
+}
+
+@media(max-width:768px){
+
+header{
+flex-direction:column;
+gap:15px;
+}
+
+.top h1{
+font-size:28px;
+}
+
+#playersContainer{
+padding:20px;
+}
+
+}
